@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: supportai-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: EMBEDDING_PROVIDER
+        value: chroma_default
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: DEMO_MODE
+        value: "true"
+      - key: CORS_ORIGINS
+        value: https://customersupport-delta-two.vercel.app,http://localhost:5173
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false

@@ -1,0 +1,26 @@
+# NOVA MART - PAYMENT & BILLING POLICY
+
+## 1. Accepted Payment Methods
+NovaMart accepts a broad range of secure digital and card payment options:
+- Credit & Debit Cards: Visa, MasterCard, American Express, Discover, and Diners Club.
+- Digital Wallets: Apple Pay, Google Pay, and PayPal.
+- Bank Transfers & UPI: Direct Net Banking and UPI payments (where supported).
+- Cash on Delivery (COD): Available for domestic standard orders under $100 in eligible zip codes.
+- Pre-paid gift cards and NovaMart store credit vouchers.
+
+## 2. Failed Payments
+- If a payment transaction fails during checkout, no order is placed and your shopping cart remains intact.
+- Common causes for payment failures include: incorrect CVV/billing zip code, insufficient funds, expired cards, or temporary bank server downtimes.
+- In the event that funds were deducted from your bank or card account despite a failed checkout screen, banks automatically place a temporary authorization hold. These funds are typically released and reversed back to your account within 3 to 5 business days without requiring manual intervention.
+
+## 3. Duplicate Payments & Double Charges
+- If you notice two identical charges on your card statement for a single Order ID, please contact NovaMart billing support immediately.
+- Please provide:
+  - The Order ID
+  - The transaction reference IDs or screenshots showing the twin debit transactions
+- Our billing operations team will verify the duplicate transaction within 24 hours. The excess charge will be voided or reversed immediately, returning to your account within 3 to 5 business days.
+
+## 4. Payment Security & Encryption
+- NovaMart complies with PCI-DSS Level 1 compliance standards.
+- All checkout transactions are secured using 256-bit TLS/SSL encryption.
+- We never store or log your complete card number, expiration date, or CVV code on our systems.

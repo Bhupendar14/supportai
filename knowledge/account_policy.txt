@@ -1,0 +1,31 @@
+# NOVA MART - CUSTOMER ACCOUNT POLICY
+
+## 1. Overview
+Your NovaMart account gives you instant access to order history, tracking updates, saved shipping addresses, and payment preferences.
+
+## 2. Password Reset
+- If you have forgotten your password or wish to reset it:
+  1. Click "Sign In" on the NovaMart homepage.
+  2. Select the "Forgot Password?" link below the password entry field.
+  3. Enter the email address associated with your NovaMart account.
+  4. A secure password reset link will be emailed to you immediately.
+- For security, password reset links expire after 30 minutes. If the link expires, request a new one from the sign-in screen.
+- Ensure passwords contain at least 8 characters, including an uppercase letter, a number, and a special symbol.
+
+## 3. Account Problems & Lockouts
+- For security and account protection, accounts are temporarily locked for 15 minutes after 5 consecutive incorrect password attempts.
+- If your account remains locked or you believe your account has been compromised:
+  - Contact customer support via live chat or email support@novamart-example.com.
+  - Our security team will ask you to verify your identity (confirming recent order IDs and phone number) before unlocking your account.
+
+## 4. Updating Customer Information
+- You can manage and update your personal information anytime:
+  - Go to "My Account" -> "Profile Settings".
+  - You can modify your name, primary email address, contact phone number, and communication preferences.
+  - To manage delivery addresses, go to "Address Book". You can add new shipping locations, edit existing ones, or select a default delivery address.
+- Important Notice Regarding In-Flight Orders: Updating your address in your Account Profile does not update the shipping address of orders that are already placed or marked as "Shipped". For orders placed recently, contact customer support immediately for dispatch adjustment.
+
+## 5. Account Deletion & Privacy Rights
+- Customers have the right to request full account deletion and erasure of personal data under applicable data privacy laws.
+- To request account deletion, navigate to "Privacy & Security" -> "Delete My Account" or submit a ticket to our support team.
+- Account deletion takes effect within 30 days, following mandatory retention periods required for tax and transaction records.

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "Can I return an item 25 days after it was delivered?",
+    "category": "refund",
+    "source_document": "refund_policy.txt",
+    "expected_answer_summary": "Yes, NovaMart offers a 30-day return window from the date of confirmed delivery for unused items in original packaging."
+  },
+  {
+    "id": 2,
+    "question": "My package arrived with a cracked screen. What should I do?",
+    "category": "refund",
+    "source_document": "refund_policy.txt",
+    "expected_answer_summary": "Notify customer support within 48 hours of delivery with photos of the damaged item and packaging for a free replacement or 100% refund."
+  },
+  {
+    "id": 3,
+    "question": "How long does standard delivery take to reach my home?",
+    "category": "delivery",
+    "source_document": "delivery_policy.txt",
+    "expected_answer_summary": "Standard Ground Shipping typically takes 3 to 5 business days for domestic orders."
+  },
+  {
+    "id": 4,
+    "question": "Where can I find the tracking number for my shipment?",
+    "category": "delivery",
+    "source_document": "delivery_policy.txt",
+    "expected_answer_summary": "The tracking number is sent via email and SMS when the order ships, and can also be tracked at NovaMart.com/track."
+  },
+  {
+    "id": 5,
+    "question": "I placed an order an hour ago, can I cancel it?",
+    "category": "cancellation",
+    "source_document": "cancellation_policy.txt",
+    "expected_answer_summary": "Yes, orders can be canceled free of charge within 2 hours of placement directly from the 'My Orders' dashboard."
+  },
+  {
+    "id": 6,
+    "question": "My order has already shipped. Can I still cancel it?",
+    "category": "cancellation",
+    "source_document": "cancellation_policy.txt",
+    "expected_answer_summary": "Shipped orders cannot be canceled in transit; you can refuse delivery from the courier or return it within 30 days."
+  },
+  {
+    "id": 7,
+    "question": "What payment methods do you accept at checkout?",
+    "category": "payment",
+    "source_document": "payment_policy.txt",
+    "expected_answer_summary": "We accept major credit/debit cards (Visa, MasterCard, Amex, Discover), digital wallets (Apple Pay, Google Pay, PayPal), net banking/UPI, and COD under $100."
+  },
+  {
+    "id": 8,
+    "question": "I was charged twice on my credit card for one order. How do I fix this?",
+    "category": "payment",
+    "source_document": "payment_policy.txt",
+    "expected_answer_summary": "Contact billing support with your Order ID and transaction references. The billing team will verify and reverse the duplicate charge within 24-48 hours."
+  },
+  {
+    "id": 9,
+    "question": "How do I reset my forgotten account password?",
+    "category": "account",
+    "source_document": "account_policy.txt",
+    "expected_answer_summary": "Click 'Forgot Password?' on the sign-in screen and enter your registered email. A password reset link will be sent, valid for 30 minutes."
+  },
+  {
+    "id": 10,
+    "question": "My account was locked after entering the wrong password. How do I unlock it?",
+    "category": "account",
+    "source_document": "account_policy.txt",
+    "expected_answer_summary": "Accounts are locked for 15 minutes after 5 consecutive incorrect attempts. For immediate help, contact support for identity verification."
+  }
+]

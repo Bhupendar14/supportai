@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+chroma_db/
+support_ai.db
+.env
+.venv/
+venv/

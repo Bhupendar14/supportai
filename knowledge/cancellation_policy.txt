@@ -1,0 +1,23 @@
+# NOVA MART - ORDER CANCELLATION POLICY
+
+## 1. Overview
+NovaMart processes and packs customer orders quickly to ensure rapid fulfillment. Please review the cancellation terms below.
+
+## 2. Cancellation Window
+- Orders can be canceled free of charge within 2 hours of order placement, or before the warehouse begins order packing and preparation.
+- You can cancel directly from your customer account dashboard:
+  1. Log in to NovaMart.com.
+  2. Go to "My Orders".
+  3. Select the relevant order and click the "Cancel Order" button.
+- If the "Cancel Order" button is no longer visible, the order has entered fulfillment and cannot be canceled via the automated dashboard.
+
+## 3. Cancellation After Shipment
+- Once an order status is marked as "Shipped" and assigned a carrier tracking number, it cannot be canceled, redirected, or intercepted in transit.
+- If your order has already shipped:
+  - Option A (Refuse Delivery): When the carrier attempts delivery, politely inform the courier that you refuse delivery of the package. It will be returned directly to our fulfillment center.
+  - Option B (Standard Return): Accept the delivery and initiate a standard return within 30 days under our Refund Policy.
+- Once the returned package arrives back at our warehouse, your refund will be processed promptly.
+
+## 4. Cancellation Refunds & Timeframe
+- For orders canceled within the eligible cancellation window, a full refund including shipping charges is initiated automatically within 24 hours.
+- The refunded funds typically appear in your original payment account within 3 to 5 business days, depending on your card issuer or banking provider.

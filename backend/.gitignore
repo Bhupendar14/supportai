@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local Vector Database & Stores
+# chroma_db/ can be re-indexed using: python ingest.py
+chroma_db/
+*.db
+support_ai.db
+
+# Environment secrets
+.env
+.env*.local
+!.env.example
+
+# IDE & logs
+.vscode/
+.idea/
+*.log
